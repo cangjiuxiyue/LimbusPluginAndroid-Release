@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.3.1",
+      "versionCode": 312,
+      "publishedAt": "2026-12-15T05:49:42Z",
+      "notes": "v1.3.1：修复 il2cpp_init 时序导致的进游戏闪退；巡航悬浮窗新增金色「启动」按钮；全部悬浮窗与菜单改为实心不透明暗金配色",
+      "assetName": "LimbusPluginAndroid-v1.3.1-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/LimbusPluginAndroid-v1.3.1-arm64.apk",
+      "sizeBytes": 134300961,
+      "sha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
+      "patches": [
+        {
+          "fromVersionCode": 310,
+          "fromSha256": "11c7e9cb20f59058b25ec7da26d51d1c798bfc39830b085999e4366dafc6af7f",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-310-to-312.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-310-to-312.bsdiff",
+          "patchSize": 4143634,
+          "patchSha256": "8f33b39c0bc9e7623311c1fd87f089e56b4af0d790f676b4c3a819b5f47b1617"
+        },
+        {
+          "fromVersionCode": 311,
+          "fromSha256": "6c7b2be6a6ecda604f7bd227c7b718cc1a7d046ee947fe162f51d5dde9924eac",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-311-to-312.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-311-to-312.bsdiff",
+          "patchSize": 3069282,
+          "patchSha256": "8459e85c9dbfaab9fb45a79342707d4899ee7e770bc3503adb10e120c4eaa3a7"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.0",
       "versionCode": 311,
       "publishedAt": "2026-12-15T03:34:28Z",
