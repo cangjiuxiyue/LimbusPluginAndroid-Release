@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.9",
+      "versionCode": 320,
+      "publishedAt": "2026-12-15T14:58:46Z",
+      "notes": "v1.3.9: 合并重复的数据资源迁移入口至维护终端页，移除辅助页重复卡片",
+      "assetName": "LimbusPluginAndroid-v1.3.9-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/LimbusPluginAndroid-v1.3.9-arm64.apk",
+      "sizeBytes": 134313249,
+      "sha256": "79b2db6c0fa82707710d3099f6de74d20d1a4a3cad19167e73b92bdfe24a1924",
+      "patches": [
+        {
+          "fromVersionCode": 317,
+          "fromSha256": "fbdcc379f803f9bc3d262658185ddde64e52045c72f4aaa5cee0ef5384df5fc8",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/patch-317-to-320.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/patch-317-to-320.bsdiff",
+          "patchSize": 4073819,
+          "patchSha256": "f649cadfce1fdb93cdaf3d83cf07c6cbc36e2c0d16318a89089eec48dddc94fb"
+        },
+        {
+          "fromVersionCode": 318,
+          "fromSha256": "dd329472e97ef2a73391b40f90eeda8562d1b598c723ef98f8b652b50c18ef80",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/patch-318-to-320.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/patch-318-to-320.bsdiff",
+          "patchSize": 4050645,
+          "patchSha256": "f78f9e246fd0fa7eaf02b97bc0c3e63455e0a30ffb4abe141239be31e1fc970e"
+        },
+        {
+          "fromVersionCode": 319,
+          "fromSha256": "8266c2a061b979a7bcbd235ae317f3a2bd52fbb589047d03577e8afc54e703d9",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/patch-319-to-320.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/patch-319-to-320.bsdiff",
+          "patchSize": 3099006,
+          "patchSha256": "de68524a125006fb6c41c2ec38dfdf0192a445ab60164e6dacc6a4e40767b92b"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.8",
       "versionCode": 319,
       "publishedAt": "2026-12-15T14:43:57Z",
