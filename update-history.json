@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.3",
+      "versionCode": 314,
+      "publishedAt": "2026-12-15T06:49:16Z",
+      "notes": "v1.3.3：修复战斗结束结算面板出现时未退出 await_transition 导致误判暂停「战斗尚未开始，请确认画面后继续」",
+      "assetName": "LimbusPluginAndroid-v1.3.3-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/LimbusPluginAndroid-v1.3.3-arm64.apk",
+      "sizeBytes": 134305057,
+      "sha256": "ff81e322e01af0c3dbbf4a7d367d121f738e10f6feb2791076ed8666c5be68e5",
+      "patches": [
+        {
+          "fromVersionCode": 311,
+          "fromSha256": "6c7b2be6a6ecda604f7bd227c7b718cc1a7d046ee947fe162f51d5dde9924eac",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-311-to-314.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-311-to-314.bsdiff",
+          "patchSize": 3159640,
+          "patchSha256": "f488e7cd17cd422cb2ee4edea6f57edcadf85d5f573021ddde96a054d3ddecf7"
+        },
+        {
+          "fromVersionCode": 312,
+          "fromSha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-312-to-314.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-312-to-314.bsdiff",
+          "patchSize": 3158380,
+          "patchSha256": "0cd5c3956daccdfef5f271663806e7f47414611717c11f0f47c7026766529792"
+        },
+        {
+          "fromVersionCode": 313,
+          "fromSha256": "0cc909fad9f1cc96ed0b978021a9fcd75e1c19a9d091497527d8889635604e28",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-313-to-314.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-313-to-314.bsdiff",
+          "patchSize": 3098068,
+          "patchSha256": "d4e7e96f633b59525c31fe4eabc9c84aa5df48640200b42f9d713194b7b19fc8"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.2",
       "versionCode": 313,
       "publishedAt": "2026-12-15T06:05:34Z",
