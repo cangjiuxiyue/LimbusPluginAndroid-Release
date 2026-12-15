@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.6",
+      "versionCode": 317,
+      "publishedAt": "2026-12-15T13:33:30Z",
+      "notes": "v1.3.6：新增「进入剧情直接跳过 (storyInstantSkip)」功能（零点击自动捕获 StoryManager，稳定 400ms 后单次触发 Skip 防崩溃）；同步完善 storyAutoRead",
+      "assetName": "LimbusPluginAndroid-v1.3.6-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/LimbusPluginAndroid-v1.3.6-arm64.apk",
+      "sizeBytes": 134305057,
+      "sha256": "fbdcc379f803f9bc3d262658185ddde64e52045c72f4aaa5cee0ef5384df5fc8",
+      "patches": [
+        {
+          "fromVersionCode": 314,
+          "fromSha256": "ff81e322e01af0c3dbbf4a7d367d121f738e10f6feb2791076ed8666c5be68e5",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/patch-314-to-317.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/patch-314-to-317.bsdiff",
+          "patchSize": 4060545,
+          "patchSha256": "3febaf418599d3a2f0910fe01e4f10f846903779bbbabf2c9cb740cd181437f2"
+        },
+        {
+          "fromVersionCode": 315,
+          "fromSha256": "befa4f85e794d72b3d9414094dd7f5bb0662a1f0a4fae2d4a4173e9f2cea1319",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/patch-315-to-317.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/patch-315-to-317.bsdiff",
+          "patchSize": 4062740,
+          "patchSha256": "9de4ad5aa53051e5d5d69c7fc9c655a76b496bf0703548bdad2b535bf16ab3b7"
+        },
+        {
+          "fromVersionCode": 316,
+          "fromSha256": "0b69c4b69e3c112b1b4e66edaf6c1c976b8f4a5892aad9d38b9b82a30be41945",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/patch-316-to-317.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/patch-316-to-317.bsdiff",
+          "patchSize": 4019441,
+          "patchSha256": "a30de38937828a13a62692193a1d9e88e0f8027c3853c60f3e021bd7dd508819"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.5",
       "versionCode": 316,
       "publishedAt": "2026-12-15T07:55:43Z",
