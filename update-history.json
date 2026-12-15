@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.4",
+      "versionCode": 315,
+      "publishedAt": "2026-12-15T07:34:01Z",
+      "notes": "v1.3.4：修复剧情自动推进 (storyAutoRead) 因 InputReadStory 返回 false 立即卸载指针导致失效的问题",
+      "assetName": "LimbusPluginAndroid-v1.3.4-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/LimbusPluginAndroid-v1.3.4-arm64.apk",
+      "sizeBytes": 134305057,
+      "sha256": "befa4f85e794d72b3d9414094dd7f5bb0662a1f0a4fae2d4a4173e9f2cea1319",
+      "patches": [
+        {
+          "fromVersionCode": 312,
+          "fromSha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-312-to-315.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-312-to-315.bsdiff",
+          "patchSize": 4048162,
+          "patchSha256": "98a69301aa4921c75594faf13d1f2b8b7fa95156f5c9c0355239611d26f24ed5"
+        },
+        {
+          "fromVersionCode": 313,
+          "fromSha256": "0cc909fad9f1cc96ed0b978021a9fcd75e1c19a9d091497527d8889635604e28",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-313-to-315.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-313-to-315.bsdiff",
+          "patchSize": 4006953,
+          "patchSha256": "1ab36ee891c19d1e7869be1de6cbfb5f44de0f7465c48294d9b8de0f6f1b1043"
+        },
+        {
+          "fromVersionCode": 314,
+          "fromSha256": "ff81e322e01af0c3dbbf4a7d367d121f738e10f6feb2791076ed8666c5be68e5",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-314-to-315.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-314-to-315.bsdiff",
+          "patchSize": 4045821,
+          "patchSha256": "019c94fb381e47ac1b3fae0c160a489c25d6857d7a3a7035834725cfb69fe61d"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.3",
       "versionCode": 314,
       "publishedAt": "2026-12-15T06:49:16Z",
