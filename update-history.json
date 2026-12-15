@@ -1,0 +1,24 @@
+{
+  "releases": [
+    {
+      "tag": "v1.3.0",
+      "versionCode": 311,
+      "publishedAt": "2026-12-15T03:34:28Z",
+      "notes": "v1.3.0：新增巡航托管（日常+镜牢）、Mod/皮肤/语音/独立BGM管理器、画面FPS与分辨率缩放、内置AI补译工作台（汉化页）、双端数据备份与跨机迁移、增量更新与GitHub/Gitee双源容灾",
+      "assetName": "LimbusPluginAndroid-v1.3.0-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.0/LimbusPluginAndroid-v1.3.0-arm64.apk",
+      "sizeBytes": 134300961,
+      "sha256": "bb3769774479e825c9e8812dfcf2e72871a041d868dd7a9b5da85f9e8fd5c127",
+      "patches": [
+        {
+          "fromVersionCode": 310,
+          "fromSha256": "11c7e9cb20f59058b25ec7da26d51d1c798bfc39830b085999e4366dafc6af7f",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.0/patch-310-to-311.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.0/patch-310-to-311.bsdiff",
+          "patchSize": 4143024,
+          "patchSha256": "bc716c6ce9f66062411661c68c0ef6544b399a9acb02ecbc13762bcfac44c6d4"
+        }
+      ]
+    }
+  ]
+}
