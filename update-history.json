@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.8",
+      "versionCode": 319,
+      "publishedAt": "2026-12-15T14:43:57Z",
+      "notes": "v1.3.8: 修复 StorySystem.StoryManager 零首击捕获、调整剧情自动推进单步节奏、完善剧情总开关门控、新增宿主防 Hook/防抓包/反调试加固",
+      "assetName": "LimbusPluginAndroid-v1.3.8-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/LimbusPluginAndroid-v1.3.8-arm64.apk",
+      "sizeBytes": 134313249,
+      "sha256": "8266c2a061b979a7bcbd235ae317f3a2bd52fbb589047d03577e8afc54e703d9",
+      "patches": [
+        {
+          "fromVersionCode": 316,
+          "fromSha256": "0b69c4b69e3c112b1b4e66edaf6c1c976b8f4a5892aad9d38b9b82a30be41945",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-316-to-319.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-316-to-319.bsdiff",
+          "patchSize": 4072278,
+          "patchSha256": "cc33f50a8fb4d8cbc584c40f4142c826c02f384f55ae752f9379602b89c54698"
+        },
+        {
+          "fromVersionCode": 317,
+          "fromSha256": "fbdcc379f803f9bc3d262658185ddde64e52045c72f4aaa5cee0ef5384df5fc8",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-317-to-319.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-317-to-319.bsdiff",
+          "patchSize": 4074552,
+          "patchSha256": "9fc3e2d4a6cebb86a5e6eb172956a485e03ee93feea08276660b49050af5c5d0"
+        },
+        {
+          "fromVersionCode": 318,
+          "fromSha256": "dd329472e97ef2a73391b40f90eeda8562d1b598c723ef98f8b652b50c18ef80",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-318-to-319.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-318-to-319.bsdiff",
+          "patchSize": 4067121,
+          "patchSha256": "768318cdff020a0327d92b5b2769b722998c11be8f5dad3ee4e34a708f29c636"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.7",
       "versionCode": 318,
       "publishedAt": "2026-12-15T13:43:58Z",
