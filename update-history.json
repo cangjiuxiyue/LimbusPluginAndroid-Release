@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.2",
+      "versionCode": 313,
+      "publishedAt": "2026-12-15T06:05:34Z",
+      "notes": "v1.3.2：修复Gitee更新通道与增量补丁302重定向拦截、统一配置存储确保可自由切换通道；巡航快捷任务新增「立即启动」按钮",
+      "assetName": "LimbusPluginAndroid-v1.3.2-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/LimbusPluginAndroid-v1.3.2-arm64.apk",
+      "sizeBytes": 134305057,
+      "sha256": "0cc909fad9f1cc96ed0b978021a9fcd75e1c19a9d091497527d8889635604e28",
+      "patches": [
+        {
+          "fromVersionCode": 310,
+          "fromSha256": "11c7e9cb20f59058b25ec7da26d51d1c798bfc39830b085999e4366dafc6af7f",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-310-to-313.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-310-to-313.bsdiff",
+          "patchSize": 4146045,
+          "patchSha256": "f45cdb40850e22cffcdcf23cdfcf9890b544f59f2d5b388d6bb139db49722274"
+        },
+        {
+          "fromVersionCode": 311,
+          "fromSha256": "6c7b2be6a6ecda604f7bd227c7b718cc1a7d046ee947fe162f51d5dde9924eac",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-311-to-313.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-311-to-313.bsdiff",
+          "patchSize": 3162087,
+          "patchSha256": "80c4b13d1f3c71367c2685d490d151248443d3c0091dd5994420088dfbb50674"
+        },
+        {
+          "fromVersionCode": 312,
+          "fromSha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-312-to-313.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-312-to-313.bsdiff",
+          "patchSize": 3160944,
+          "patchSha256": "94f820bc1437f04ff46faa828b165a258a9c24b0abf7e27e9ff2fedd4a09351d"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.1",
       "versionCode": 312,
       "publishedAt": "2026-12-15T05:49:42Z",
