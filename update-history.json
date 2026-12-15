@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.7",
+      "versionCode": 318,
+      "publishedAt": "2026-12-15T13:43:58Z",
+      "notes": "v1.3.7：扩展 StoryManager 17 个进剧情/播对白生命周期入口，实现真正零点击自动捕获并触发剧情推进或一键跳过",
+      "assetName": "LimbusPluginAndroid-v1.3.7-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.7/LimbusPluginAndroid-v1.3.7-arm64.apk",
+      "sizeBytes": 134309153,
+      "sha256": "dd329472e97ef2a73391b40f90eeda8562d1b598c723ef98f8b652b50c18ef80",
+      "patches": [
+        {
+          "fromVersionCode": 315,
+          "fromSha256": "befa4f85e794d72b3d9414094dd7f5bb0662a1f0a4fae2d4a4173e9f2cea1319",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.7/patch-315-to-318.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.7/patch-315-to-318.bsdiff",
+          "patchSize": 4065103,
+          "patchSha256": "9060491b29e8d2930d6f15bd6f570fa195700bb4110e139dd4da7ab982f5378a"
+        },
+        {
+          "fromVersionCode": 316,
+          "fromSha256": "0b69c4b69e3c112b1b4e66edaf6c1c976b8f4a5892aad9d38b9b82a30be41945",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.7/patch-316-to-318.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.7/patch-316-to-318.bsdiff",
+          "patchSize": 3977061,
+          "patchSha256": "6df2707b583b6db499ed7782e53b5a26274e99da5986e7071ae062dccc081bd7"
+        },
+        {
+          "fromVersionCode": 317,
+          "fromSha256": "fbdcc379f803f9bc3d262658185ddde64e52045c72f4aaa5cee0ef5384df5fc8",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.7/patch-317-to-318.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.7/patch-317-to-318.bsdiff",
+          "patchSize": 3861467,
+          "patchSha256": "184ae7687e780cdf7c0870580de273ebc9e66ff6d97fd511423ca5d717fec49a"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.6",
       "versionCode": 317,
       "publishedAt": "2026-12-15T13:33:30Z",
