@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.10",
+      "versionCode": 321,
+      "publishedAt": "2026-12-16T03:11:07Z",
+      "notes": "v1.3.10: 关闭 allowNativeHeapPointerTagging 解决 Android 16 Unity AssetGarbageCol 闪退",
+      "assetName": "LimbusPluginAndroid-v1.3.10-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.10/LimbusPluginAndroid-v1.3.10-arm64.apk",
+      "sizeBytes": 134313249,
+      "sha256": "4ce02f5d19f10d5b76d7a1d144eecd96c32b4ea7ba1cfbdae2194d27ffb349c3",
+      "patches": [
+        {
+          "fromVersionCode": 318,
+          "fromSha256": "dd329472e97ef2a73391b40f90eeda8562d1b598c723ef98f8b652b50c18ef80",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.10/patch-318-to-321.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.10/patch-318-to-321.bsdiff",
+          "patchSize": 4070953,
+          "patchSha256": "4e79db1ed26d9bd13e6b50eb5f87861cd96b08f423ba7686738639444a2c2be2"
+        },
+        {
+          "fromVersionCode": 319,
+          "fromSha256": "8266c2a061b979a7bcbd235ae317f3a2bd52fbb589047d03577e8afc54e703d9",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.10/patch-319-to-321.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.10/patch-319-to-321.bsdiff",
+          "patchSize": 3100530,
+          "patchSha256": "75456d54eaadfd9f33e1607066e8246504d1ba3626c2bd5b899b6d328358ea53"
+        },
+        {
+          "fromVersionCode": 320,
+          "fromSha256": "79b2db6c0fa82707710d3099f6de74d20d1a4a3cad19167e73b92bdfe24a1924",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.10/patch-320-to-321.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.10/patch-320-to-321.bsdiff",
+          "patchSize": 2937203,
+          "patchSha256": "39065298f654097b4c5c12d5dd536fe8fd9bbc00a9a6e61c3deeacb7ee11d6e1"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.9",
       "versionCode": 320,
       "publishedAt": "2026-12-15T14:58:46Z",
@@ -313,26 +349,6 @@
           "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-311-to-312.bsdiff",
           "patchSize": 3069282,
           "patchSha256": "8459e85c9dbfaab9fb45a79342707d4899ee7e770bc3503adb10e120c4eaa3a7"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.0",
-      "versionCode": 311,
-      "publishedAt": "2026-12-15T03:34:28Z",
-      "notes": "v1.3.0：新增巡航托管（日常+镜牢）、Mod/皮肤/语音/独立BGM管理器、画面FPS与分辨率缩放、内置AI补译工作台（汉化页）、双端数据备份与跨机迁移、增量更新与GitHub/Gitee双源容灾",
-      "assetName": "LimbusPluginAndroid-v1.3.0-arm64.apk",
-      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.0/LimbusPluginAndroid-v1.3.0-arm64.apk",
-      "sizeBytes": 134300961,
-      "sha256": "bb3769774479e825c9e8812dfcf2e72871a041d868dd7a9b5da85f9e8fd5c127",
-      "patches": [
-        {
-          "fromVersionCode": 310,
-          "fromSha256": "11c7e9cb20f59058b25ec7da26d51d1c798bfc39830b085999e4366dafc6af7f",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.0/patch-310-to-311.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.0/patch-310-to-311.bsdiff",
-          "patchSize": 4143024,
-          "patchSha256": "bc716c6ce9f66062411661c68c0ef6544b399a9acb02ecbc13762bcfac44c6d4"
         }
       ]
     }
