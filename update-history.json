@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.11",
+      "versionCode": 322,
+      "publishedAt": "2026-12-16T03:18:41Z",
+      "notes": "v1.3.11: 新增多跳链式增量升级，跨多版本自动寻路接力合成且仅安装一次",
+      "assetName": "LimbusPluginAndroid-v1.3.11-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.11/LimbusPluginAndroid-v1.3.11-arm64.apk",
+      "sizeBytes": 134313249,
+      "sha256": "5197846a3665b1a0e4384948af003e5092a906a09591c8d8c3dd0943ca93e03e",
+      "patches": [
+        {
+          "fromVersionCode": 319,
+          "fromSha256": "8266c2a061b979a7bcbd235ae317f3a2bd52fbb589047d03577e8afc54e703d9",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.11/patch-319-to-322.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.11/patch-319-to-322.bsdiff",
+          "patchSize": 3174299,
+          "patchSha256": "62577d34c0c9627977954e3651c4ba481e392f285b1d7c2d2dc5c31a24ba590e"
+        },
+        {
+          "fromVersionCode": 320,
+          "fromSha256": "79b2db6c0fa82707710d3099f6de74d20d1a4a3cad19167e73b92bdfe24a1924",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.11/patch-320-to-322.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.11/patch-320-to-322.bsdiff",
+          "patchSize": 3173834,
+          "patchSha256": "534472fdf6e1ac73d4eb85f7cdea9156db698d781e3f11fd7b705cef807ee4c3"
+        },
+        {
+          "fromVersionCode": 321,
+          "fromSha256": "4ce02f5d19f10d5b76d7a1d144eecd96c32b4ea7ba1cfbdae2194d27ffb349c3",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.11/patch-321-to-322.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.11/patch-321-to-322.bsdiff",
+          "patchSize": 3172163,
+          "patchSha256": "725ae5979ced42fbd707f6c2235601c193586a7559e296332ecfc437b66fded3"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.10",
       "versionCode": 321,
       "publishedAt": "2026-12-16T03:11:07Z",
@@ -321,34 +357,6 @@
           "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-312-to-313.bsdiff",
           "patchSize": 3160944,
           "patchSha256": "94f820bc1437f04ff46faa828b165a258a9c24b0abf7e27e9ff2fedd4a09351d"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.1",
-      "versionCode": 312,
-      "publishedAt": "2026-12-15T05:49:42Z",
-      "notes": "v1.3.1：修复 il2cpp_init 时序导致的进游戏闪退；巡航悬浮窗新增金色「启动」按钮；全部悬浮窗与菜单改为实心不透明暗金配色",
-      "assetName": "LimbusPluginAndroid-v1.3.1-arm64.apk",
-      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/LimbusPluginAndroid-v1.3.1-arm64.apk",
-      "sizeBytes": 134300961,
-      "sha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
-      "patches": [
-        {
-          "fromVersionCode": 310,
-          "fromSha256": "11c7e9cb20f59058b25ec7da26d51d1c798bfc39830b085999e4366dafc6af7f",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-310-to-312.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-310-to-312.bsdiff",
-          "patchSize": 4143634,
-          "patchSha256": "8f33b39c0bc9e7623311c1fd87f089e56b4af0d790f676b4c3a819b5f47b1617"
-        },
-        {
-          "fromVersionCode": 311,
-          "fromSha256": "6c7b2be6a6ecda604f7bd227c7b718cc1a7d046ee947fe162f51d5dde9924eac",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-311-to-312.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.1/patch-311-to-312.bsdiff",
-          "patchSize": 3069282,
-          "patchSha256": "8459e85c9dbfaab9fb45a79342707d4899ee7e770bc3503adb10e120c4eaa3a7"
         }
       ]
     }
