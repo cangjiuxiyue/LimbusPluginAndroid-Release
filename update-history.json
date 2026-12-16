@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.3.13",
+      "versionCode": 324,
+      "publishedAt": "2026-12-16T04:23:51Z",
+      "notes": "v1.3.13 更新说明：移植战斗 Mod 粒子/拖尾/贴图隔离与尺寸朝向适配，修复集中遭遇战守备断链、进战读取真实编队防误触、日常采光 12 人编队保留及镜牢商店回执，优化窄屏规则设置。",
+      "assetName": "LimbusPluginAndroid-v1.3.13-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.13/LimbusPluginAndroid-v1.3.13-arm64.apk",
+      "sizeBytes": 134370593,
+      "sha256": "69eb5d648274f8719d6c24db58a6d81b22bfe13523615b322c4d67a14fea433d",
+      "patches": [
+        {
+          "fromVersionCode": 323,
+          "fromSha256": "386bd1cc0e2768b9848a5da0513a1f7bbc01f0eba022ad6d942c10e4fe04f9d3",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.13/patch-323-to-324.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.13/patch-323-to-324.bsdiff",
+          "patchSize": 4144628,
+          "patchSha256": "6515255fe3d189e3f9bdd15aba84c196571b92c50f5d24a379e04c04f74d40b2"
+        },
+        {
+          "fromVersionCode": 322,
+          "fromSha256": "5197846a3665b1a0e4384948af003e5092a906a09591c8d8c3dd0943ca93e03e",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.13/patch-322-to-324.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.13/patch-322-to-324.bsdiff",
+          "patchSize": 4144590,
+          "patchSha256": "b07312b68d513bb7ee451219e4c98ee11192057096fb88303af6ba58b83a5960"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.12",
       "versionCode": 323,
       "publishedAt": "2026-12-16T03:30:24Z",
@@ -321,42 +349,6 @@
           "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-314-to-315.bsdiff",
           "patchSize": 4045821,
           "patchSha256": "019c94fb381e47ac1b3fae0c160a489c25d6857d7a3a7035834725cfb69fe61d"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.3",
-      "versionCode": 314,
-      "publishedAt": "2026-12-15T06:49:16Z",
-      "notes": "v1.3.3：修复战斗结束结算面板出现时未退出 await_transition 导致误判暂停「战斗尚未开始，请确认画面后继续」",
-      "assetName": "LimbusPluginAndroid-v1.3.3-arm64.apk",
-      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/LimbusPluginAndroid-v1.3.3-arm64.apk",
-      "sizeBytes": 134305057,
-      "sha256": "ff81e322e01af0c3dbbf4a7d367d121f738e10f6feb2791076ed8666c5be68e5",
-      "patches": [
-        {
-          "fromVersionCode": 311,
-          "fromSha256": "6c7b2be6a6ecda604f7bd227c7b718cc1a7d046ee947fe162f51d5dde9924eac",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-311-to-314.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-311-to-314.bsdiff",
-          "patchSize": 3159640,
-          "patchSha256": "f488e7cd17cd422cb2ee4edea6f57edcadf85d5f573021ddde96a054d3ddecf7"
-        },
-        {
-          "fromVersionCode": 312,
-          "fromSha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-312-to-314.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-312-to-314.bsdiff",
-          "patchSize": 3158380,
-          "patchSha256": "0cd5c3956daccdfef5f271663806e7f47414611717c11f0f47c7026766529792"
-        },
-        {
-          "fromVersionCode": 313,
-          "fromSha256": "0cc909fad9f1cc96ed0b978021a9fcd75e1c19a9d091497527d8889635604e28",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-313-to-314.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-313-to-314.bsdiff",
-          "patchSize": 3098068,
-          "patchSha256": "d4e7e96f633b59525c31fe4eabc9c84aa5df48640200b42f9d713194b7b19fc8"
         }
       ]
     }
