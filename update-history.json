@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.3.14",
+      "versionCode": 325,
+      "publishedAt": "2026-12-16T04:41:18Z",
+      "notes": "v1.3.14 更新说明：在巡航状态页新增脚本触发间隔手动调节（100ms~2000ms 滑动调节、快捷档位与一键恢复默认 400ms），修改实时生效。",
+      "assetName": "LimbusPluginAndroid-v1.3.14-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.14/LimbusPluginAndroid-v1.3.14-arm64.apk",
+      "sizeBytes": 134374689,
+      "sha256": "c40ff4cdd74c6f0ebe56f1fdf0db3b3ebe9f54255d502f77b4e0929a2ae863e9",
+      "patches": [
+        {
+          "fromVersionCode": 324,
+          "fromSha256": "69eb5d648274f8719d6c24db58a6d81b22bfe13523615b322c4d67a14fea433d",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.14/patch-324-to-325.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.14/patch-324-to-325.bsdiff",
+          "patchSize": 3184125,
+          "patchSha256": "b85502638d8911196fe08797d61aa05e7e45ff4b676944846a39931a7f19dda1"
+        },
+        {
+          "fromVersionCode": 323,
+          "fromSha256": "386bd1cc0e2768b9848a5da0513a1f7bbc01f0eba022ad6d942c10e4fe04f9d3",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.14/patch-323-to-325.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.14/patch-323-to-325.bsdiff",
+          "patchSize": 4142167,
+          "patchSha256": "0637b7b281e1fb9aa9917c3f7681c9b270d70ed500ea02db94690b8ffcd41507"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.13",
       "versionCode": 324,
       "publishedAt": "2026-12-16T04:23:51Z",
@@ -313,42 +341,6 @@
           "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/patch-315-to-316.bsdiff",
           "patchSize": 4052875,
           "patchSha256": "0fd3aa30a3095d3c0b0b5e80ca66f3c39a814a5bbb23b5fc501757dc412816cb"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.4",
-      "versionCode": 315,
-      "publishedAt": "2026-12-15T07:34:01Z",
-      "notes": "v1.3.4：修复剧情自动推进 (storyAutoRead) 因 InputReadStory 返回 false 立即卸载指针导致失效的问题",
-      "assetName": "LimbusPluginAndroid-v1.3.4-arm64.apk",
-      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/LimbusPluginAndroid-v1.3.4-arm64.apk",
-      "sizeBytes": 134305057,
-      "sha256": "befa4f85e794d72b3d9414094dd7f5bb0662a1f0a4fae2d4a4173e9f2cea1319",
-      "patches": [
-        {
-          "fromVersionCode": 312,
-          "fromSha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-312-to-315.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-312-to-315.bsdiff",
-          "patchSize": 4048162,
-          "patchSha256": "98a69301aa4921c75594faf13d1f2b8b7fa95156f5c9c0355239611d26f24ed5"
-        },
-        {
-          "fromVersionCode": 313,
-          "fromSha256": "0cc909fad9f1cc96ed0b978021a9fcd75e1c19a9d091497527d8889635604e28",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-313-to-315.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-313-to-315.bsdiff",
-          "patchSize": 4006953,
-          "patchSha256": "1ab36ee891c19d1e7869be1de6cbfb5f44de0f7465c48294d9b8de0f6f1b1043"
-        },
-        {
-          "fromVersionCode": 314,
-          "fromSha256": "ff81e322e01af0c3dbbf4a7d367d121f738e10f6feb2791076ed8666c5be68e5",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-314-to-315.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.4/patch-314-to-315.bsdiff",
-          "patchSize": 4045821,
-          "patchSha256": "019c94fb381e47ac1b3fae0c160a489c25d6857d7a3a7035834725cfb69fe61d"
         }
       ]
     }
