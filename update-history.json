@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.3.15",
+      "versionCode": 326,
+      "publishedAt": "2026-12-16T04:54:26Z",
+      "notes": "v1.3.15 更新说明：新增长时挂机内存兜底，战斗结算安全间隙检测游戏 RSS 达阈值（默认 1700 MB）自动重启游戏并接续原巡航进度。",
+      "assetName": "LimbusPluginAndroid-v1.3.15-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.15/LimbusPluginAndroid-v1.3.15-arm64.apk",
+      "sizeBytes": 134378785,
+      "sha256": "897aac7cec856260c69fa0ee0d85c6be88ee529a4c54f84a8628ba9d285ec60a",
+      "patches": [
+        {
+          "fromVersionCode": 325,
+          "fromSha256": "c40ff4cdd74c6f0ebe56f1fdf0db3b3ebe9f54255d502f77b4e0929a2ae863e9",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.15/patch-325-to-326.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.15/patch-325-to-326.bsdiff",
+          "patchSize": 3199503,
+          "patchSha256": "4506fbb32773b63fd809ccbb422db8908ba5f7f86b58ede872aaf422c8cacbc3"
+        },
+        {
+          "fromVersionCode": 324,
+          "fromSha256": "69eb5d648274f8719d6c24db58a6d81b22bfe13523615b322c4d67a14fea433d",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.15/patch-324-to-326.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.15/patch-324-to-326.bsdiff",
+          "patchSize": 3203005,
+          "patchSha256": "36a2b6bce86314d1660418af1a85815c6b0517769517dcd1fce0ecfb0366a24e"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.14",
       "versionCode": 325,
       "publishedAt": "2026-12-16T04:41:18Z",
@@ -305,42 +333,6 @@
           "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.6/patch-316-to-317.bsdiff",
           "patchSize": 4019441,
           "patchSha256": "a30de38937828a13a62692193a1d9e88e0f8027c3853c60f3e021bd7dd508819"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.5",
-      "versionCode": 316,
-      "publishedAt": "2026-12-15T07:55:43Z",
-      "notes": "v1.3.5：默认关闭高危项(boughInfinite=false)；辅助页与悬浮窗隔离高危数值区并默认折叠隐藏；倍速标注1.0x~2.0x安全区间且>3.0x红字警示；新增防封号安全公告",
-      "assetName": "LimbusPluginAndroid-v1.3.5-arm64.apk",
-      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/LimbusPluginAndroid-v1.3.5-arm64.apk",
-      "sizeBytes": 134305057,
-      "sha256": "0b69c4b69e3c112b1b4e66edaf6c1c976b8f4a5892aad9d38b9b82a30be41945",
-      "patches": [
-        {
-          "fromVersionCode": 313,
-          "fromSha256": "0cc909fad9f1cc96ed0b978021a9fcd75e1c19a9d091497527d8889635604e28",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/patch-313-to-316.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/patch-313-to-316.bsdiff",
-          "patchSize": 4053475,
-          "patchSha256": "6149141b2608188f9de94de329c58abea653e87e68c8991733c56a9665ceea41"
-        },
-        {
-          "fromVersionCode": 314,
-          "fromSha256": "ff81e322e01af0c3dbbf4a7d367d121f738e10f6feb2791076ed8666c5be68e5",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/patch-314-to-316.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/patch-314-to-316.bsdiff",
-          "patchSize": 4043085,
-          "patchSha256": "cb9451d47cf6358f07f01eac8ea3f15c2cad4788cabae5dde550f933aeec5902"
-        },
-        {
-          "fromVersionCode": 315,
-          "fromSha256": "befa4f85e794d72b3d9414094dd7f5bb0662a1f0a4fae2d4a4173e9f2cea1319",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/patch-315-to-316.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.5/patch-315-to-316.bsdiff",
-          "patchSize": 4052875,
-          "patchSha256": "0fd3aa30a3095d3c0b0b5e80ca66f3c39a814a5bbb23b5fc501757dc412816cb"
         }
       ]
     }
