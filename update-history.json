@@ -1,6 +1,42 @@
 {
   "releases": [
     {
+      "tag": "v1.3.12",
+      "versionCode": 323,
+      "publishedAt": "2026-12-16T03:30:24Z",
+      "notes": "v1.3.12: 修复脚本设置页面下拉菜单关闭/切后台后残留透明 PopupWindow 导致页面卡死的问题",
+      "assetName": "LimbusPluginAndroid-v1.3.12-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.12/LimbusPluginAndroid-v1.3.12-arm64.apk",
+      "sizeBytes": 134313249,
+      "sha256": "386bd1cc0e2768b9848a5da0513a1f7bbc01f0eba022ad6d942c10e4fe04f9d3",
+      "patches": [
+        {
+          "fromVersionCode": 320,
+          "fromSha256": "79b2db6c0fa82707710d3099f6de74d20d1a4a3cad19167e73b92bdfe24a1924",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.12/patch-320-to-323.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.12/patch-320-to-323.bsdiff",
+          "patchSize": 3172127,
+          "patchSha256": "8235c083b38c7e640343e0576ef638ca646127840ad1fd0364f9bce2a362c3e4"
+        },
+        {
+          "fromVersionCode": 321,
+          "fromSha256": "4ce02f5d19f10d5b76d7a1d144eecd96c32b4ea7ba1cfbdae2194d27ffb349c3",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.12/patch-321-to-323.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.12/patch-321-to-323.bsdiff",
+          "patchSize": 3152403,
+          "patchSha256": "3ad5d1dd0d1ffac1dd046335ba4e2ef7560ae9355b3f197082ed164f2c53f34c"
+        },
+        {
+          "fromVersionCode": 322,
+          "fromSha256": "5197846a3665b1a0e4384948af003e5092a906a09591c8d8c3dd0943ca93e03e",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.12/patch-322-to-323.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.12/patch-322-to-323.bsdiff",
+          "patchSize": 3114134,
+          "patchSha256": "ae764a2952de4c177cc8bd3e9f239e9313b5a29f778694bc2e670ec31a987721"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.11",
       "versionCode": 322,
       "publishedAt": "2026-12-16T03:18:41Z",
@@ -321,42 +357,6 @@
           "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.3/patch-313-to-314.bsdiff",
           "patchSize": 3098068,
           "patchSha256": "d4e7e96f633b59525c31fe4eabc9c84aa5df48640200b42f9d713194b7b19fc8"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.2",
-      "versionCode": 313,
-      "publishedAt": "2026-12-15T06:05:34Z",
-      "notes": "v1.3.2：修复Gitee更新通道与增量补丁302重定向拦截、统一配置存储确保可自由切换通道；巡航快捷任务新增「立即启动」按钮",
-      "assetName": "LimbusPluginAndroid-v1.3.2-arm64.apk",
-      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/LimbusPluginAndroid-v1.3.2-arm64.apk",
-      "sizeBytes": 134305057,
-      "sha256": "0cc909fad9f1cc96ed0b978021a9fcd75e1c19a9d091497527d8889635604e28",
-      "patches": [
-        {
-          "fromVersionCode": 310,
-          "fromSha256": "11c7e9cb20f59058b25ec7da26d51d1c798bfc39830b085999e4366dafc6af7f",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-310-to-313.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-310-to-313.bsdiff",
-          "patchSize": 4146045,
-          "patchSha256": "f45cdb40850e22cffcdcf23cdfcf9890b544f59f2d5b388d6bb139db49722274"
-        },
-        {
-          "fromVersionCode": 311,
-          "fromSha256": "6c7b2be6a6ecda604f7bd227c7b718cc1a7d046ee947fe162f51d5dde9924eac",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-311-to-313.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-311-to-313.bsdiff",
-          "patchSize": 3162087,
-          "patchSha256": "80c4b13d1f3c71367c2685d490d151248443d3c0091dd5994420088dfbb50674"
-        },
-        {
-          "fromVersionCode": 312,
-          "fromSha256": "4134408b0f42b91d29b4b3904c5bef96c881786264a528a23c1f96477f748dcc",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-312-to-313.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.2/patch-312-to-313.bsdiff",
-          "patchSize": 3160944,
-          "patchSha256": "94f820bc1437f04ff46faa828b165a258a9c24b0abf7e27e9ff2fedd4a09351d"
         }
       ]
     }
