@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.3",
+      "versionCode": 333,
+      "publishedAt": "2026-12-18T15:11:16Z",
+      "notes": "v1.4.3 更新说明：\n- [修复] 修复 IL2CPP 泛型共享导致 HttpRequestCommand<TReq, TRes>::Execute / ExecuteNotCloseConnectinUI 被重复内联 Hook 踩坏跳板引发闪退的问题（按函数指针去重后统一分发洗白）\n- [保留] 完整保留全模式战报安全清洗、镜牢 MirrorDungeonInputAnalytics 洗白与遥测域名拦截\n- build 333（支持从 331 / 332 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.3-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.3/LimbusPluginAndroid-v1.4.3-arm64.apk",
+      "sizeBytes": 134620527,
+      "sha256": "fbec818dadc3dbd46e611f39a2a7a50f7a3d23f54b5f0bf1b49c56b445c9c5ca",
+      "patches": [
+        {
+          "fromVersionCode": 332,
+          "fromSha256": "4bd9ca5be141a05a8f079511f9495ec9365f2993581a48dad927b7b0718c07a3",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.3/patch-332-to-333.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.3/patch-332-to-333.bsdiff",
+          "patchSize": 4313792,
+          "patchSha256": "311347737219b1954462b74b6676207479bce26ae25323902f4f210b036b95f8"
+        },
+        {
+          "fromVersionCode": 331,
+          "fromSha256": "c1723493cecf0475b380b32b77244e6b54e88f45ce03526a2c869d9529488e75",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.3/patch-331-to-333.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.3/patch-331-to-333.bsdiff",
+          "patchSize": 4184305,
+          "patchSha256": "ecb2a7de0c416acc9d249805e428376e5784bc9fbdb136e6d1114c689d5cdf2f"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.2",
       "versionCode": 332,
       "publishedAt": "2026-12-18T14:40:39Z",
