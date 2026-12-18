@@ -1,6 +1,26 @@
 {
   "releases": [
     {
+      "tag": "v1.3.18",
+      "versionCode": 329,
+      "publishedAt": "2026-12-18T04:52:20Z",
+      "notes": "v1.3.18 更新说明：同步上游 v1.3.0-build.371（逐层商店、统一领航战斗、悬浮窗任务确认页、全面的可能性饰品排序、视觉动作配对与 VirtualApp 稳定性提升等），并保留本地战斗 Mod 与高内存兜底。",
+      "assetName": "LimbusPluginAndroid-v1.3.18-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.18/LimbusPluginAndroid-v1.3.18-arm64.apk",
+      "sizeBytes": 134604143,
+      "sha256": "8c6e1abc167efb1d4c521327e6f33dc946576af92130415af917ba41f5a7051a",
+      "patches": [
+        {
+          "fromVersionCode": 328,
+          "fromSha256": "1bc60b981f58176b799623053c131f8c0a940b12bb26a86f687526f71652ef95",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.18/patch-328-to-329.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.18/patch-328-to-329.bsdiff",
+          "patchSize": 4368516,
+          "patchSha256": "01ac0fe5d0d262e543c43caef6a2803638f9e455dfcef7888ed5d0716d540039"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.17",
       "versionCode": 328,
       "publishedAt": "2026-12-17T04:40:12Z",
@@ -281,42 +301,6 @@
           "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.9/patch-319-to-320.bsdiff",
           "patchSize": 3099006,
           "patchSha256": "de68524a125006fb6c41c2ec38dfdf0192a445ab60164e6dacc6a4e40767b92b"
-        }
-      ]
-    },
-    {
-      "tag": "v1.3.8",
-      "versionCode": 319,
-      "publishedAt": "2026-12-15T14:43:57Z",
-      "notes": "v1.3.8: 修复 StorySystem.StoryManager 零首击捕获、调整剧情自动推进单步节奏、完善剧情总开关门控、新增宿主防 Hook/防抓包/反调试加固",
-      "assetName": "LimbusPluginAndroid-v1.3.8-arm64.apk",
-      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/LimbusPluginAndroid-v1.3.8-arm64.apk",
-      "sizeBytes": 134313249,
-      "sha256": "8266c2a061b979a7bcbd235ae317f3a2bd52fbb589047d03577e8afc54e703d9",
-      "patches": [
-        {
-          "fromVersionCode": 316,
-          "fromSha256": "0b69c4b69e3c112b1b4e66edaf6c1c976b8f4a5892aad9d38b9b82a30be41945",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-316-to-319.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-316-to-319.bsdiff",
-          "patchSize": 4072278,
-          "patchSha256": "cc33f50a8fb4d8cbc584c40f4142c826c02f384f55ae752f9379602b89c54698"
-        },
-        {
-          "fromVersionCode": 317,
-          "fromSha256": "fbdcc379f803f9bc3d262658185ddde64e52045c72f4aaa5cee0ef5384df5fc8",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-317-to-319.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-317-to-319.bsdiff",
-          "patchSize": 4074552,
-          "patchSha256": "9fc3e2d4a6cebb86a5e6eb172956a485e03ee93feea08276660b49050af5c5d0"
-        },
-        {
-          "fromVersionCode": 318,
-          "fromSha256": "dd329472e97ef2a73391b40f90eeda8562d1b598c723ef98f8b652b50c18ef80",
-          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-318-to-319.bsdiff",
-          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.3.8/patch-318-to-319.bsdiff",
-          "patchSize": 4067121,
-          "patchSha256": "768318cdff020a0327d92b5b2769b722998c11be8f5dad3ee4e34a708f29c636"
         }
       ]
     }
