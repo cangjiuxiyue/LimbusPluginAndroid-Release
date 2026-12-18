@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.0",
+      "versionCode": 330,
+      "publishedAt": "2026-12-18T08:02:55Z",
+      "notes": "v1.4.0 更新说明（反检测加固 + 虚拟设备伪装 + 战报安全结算）：\n- [新增] 屏蔽第三方遥测与崩溃堆栈上报（拦截 cdp.cloud.unity3d.com / uca.cloud.unity3d.com / rmonitor.qq.com / beacon.qq.com / firebase 等域名，放行游戏服与 CDN）\n- [新增] 巡航触发间隔 ±20% 随机抖动、±4~8px 触控坐标偏移与拟人随机停顿\n- [新增] 战斗数值 Hook 按需懒加载（未开数值/倍速时保持 0 Inline Hook）\n- [新增] 安装来源（getInstallerPackageName + API 30+ getInstallSourceInfo -> com.android.vending）与系统调试属性伪装（ro.debuggable/ro.secure/ro.build.tags 等）\n- [新增] 虚拟设备指纹默认启用与一键换新（伪造 Android ID / Serial / MAC / GMS AdId 并清理身份缓存，保留资源包）\n- [新增] 基于 StageResultData 实测偏移的战报清洗（回合数/金枝日志）与开局墙钟安全延时（ANR 安全）\n- build 330（支持从 328 / 329 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.0-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.0/LimbusPluginAndroid-v1.4.0-arm64.apk",
+      "sizeBytes": 134616431,
+      "sha256": "d02a7a0c160999536638e9a7a917a1627958f18545eb73fa933da1ec94578431",
+      "patches": [
+        {
+          "fromVersionCode": 329,
+          "fromSha256": "8c6e1abc167efb1d4c521327e6f33dc946576af92130415af917ba41f5a7051a",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.0/patch-329-to-330.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.0/patch-329-to-330.bsdiff",
+          "patchSize": 4383026,
+          "patchSha256": "13d864e1eb416e9f41be2e99f88045459f8aeafc6a312b3c678a6a8562e9da9c"
+        },
+        {
+          "fromVersionCode": 328,
+          "fromSha256": "1bc60b981f58176b799623053c131f8c0a940b12bb26a86f687526f71652ef95",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.0/patch-328-to-330.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.0/patch-328-to-330.bsdiff",
+          "patchSize": 4393321,
+          "patchSha256": "c937e26ca029ba0e01ce62772deae144f65ec8141f81813a6e640d929a59caf5"
+        }
+      ]
+    },
+    {
       "tag": "v1.3.18",
       "versionCode": 329,
       "publishedAt": "2026-12-18T04:52:20Z",
