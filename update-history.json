@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.5",
+      "versionCode": 335,
+      "publishedAt": "2026-12-19T05:36:29Z",
+      "notes": "v1.4.5 更新说明：\n- [修复] 修复 ChoiceEventController 倍速保护在 orig() 前校验 get_IsActivated() 导致未触发的问题，进事件首帧即回落 1.0x，并对单帧 dt 放大增加 0.10s 上限保护，防止异想体事件 UI 向上飞出屏幕与判定按钮消失\n- [增强] LimbusSIG 崩溃现场诊断新增映射文件偏移（@pgoff）、崩溃点同页机器码（pc_code）与栈返回地址扫描（v++_stack），便于精准定位原生闪退\n- [保留] 完整保留全模式战报安全清洗、镜牢 MirrorDungeonInputAnalytics 洗白与遥测域名拦截\n- build 335（支持从 333 / 334 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.5-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.5/LimbusPluginAndroid-v1.4.5-arm64.apk",
+      "sizeBytes": 134624623,
+      "sha256": "d97df334e26ef9775a49d320ae838fd5002fb28c62f443f256649e1a5fa39c92",
+      "patches": [
+        {
+          "fromVersionCode": 334,
+          "fromSha256": "0728dbd571715c135b7486fe0dc25ddc67550c03091b4ccaf7288953199b5a6d",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.5/patch-334-to-335.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.5/patch-334-to-335.bsdiff",
+          "patchSize": 4358319,
+          "patchSha256": "fa4d6aa0bdc11665220fcfaa69c9c10b21c201db4075bf43d14ccf86ffabdc68"
+        },
+        {
+          "fromVersionCode": 333,
+          "fromSha256": "fbec818dadc3dbd46e611f39a2a7a50f7a3d23f54b5f0bf1b49c56b445c9c5ca",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.5/patch-333-to-335.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.5/patch-333-to-335.bsdiff",
+          "patchSize": 4346079,
+          "patchSha256": "92a1e6d9caa742de1a659732733d6c5c87b1e24e14786b1d0f7e1764ecac280e"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.4",
       "versionCode": 334,
       "publishedAt": "2026-12-19T03:22:26Z",
