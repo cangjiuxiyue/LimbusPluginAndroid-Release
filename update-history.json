@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.7",
+      "versionCode": 337,
+      "publishedAt": "2026-12-19T07:35:32Z",
+      "notes": "v1.4.7 更新说明：\n- [安全升级] 将悬浮窗与辅助页中的「全自动战斗 (autoBattle)」切换为巡航模拟操作的「战斗自动 (巡航安全模式)」，关闭时不再调用底层战斗 Hook，更安全\n- [优化] 将界面中「战斗领航」文案统一更名为「战斗自动」\n- [保留] 完整保留双重加速修复、ChoiceEventController 倍速保护、IL2CPP GC 坏指针恢复守卫与全模式战报安全清洗\n- build 337（支持从 335 / 336 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.7-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.7/LimbusPluginAndroid-v1.4.7-arm64.apk",
+      "sizeBytes": 134628719,
+      "sha256": "218fafb269c13e84859ab3e1ede72a9e6ec3cf75d32093595639db3942bfe1de",
+      "patches": [
+        {
+          "fromVersionCode": 336,
+          "fromSha256": "3bec29e5f152a85bcb684b67774e65f591aa96cc50e00118d26e4989f9914b0e",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.7/patch-336-to-337.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.7/patch-336-to-337.bsdiff",
+          "patchSize": 3383420,
+          "patchSha256": "a0fc86fce961ff5a110a9be51dfc22727a688d6d60f2f254d936bc9ff56e3bd8"
+        },
+        {
+          "fromVersionCode": 335,
+          "fromSha256": "d97df334e26ef9775a49d320ae838fd5002fb28c62f443f256649e1a5fa39c92",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.7/patch-335-to-337.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.7/patch-335-to-337.bsdiff",
+          "patchSize": 4318957,
+          "patchSha256": "5486ed96af0f7e226df73d43941c3ca2e76ed969195777f66108a845171d0eb0"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.6",
       "versionCode": 336,
       "publishedAt": "2026-12-19T06:02:25Z",
