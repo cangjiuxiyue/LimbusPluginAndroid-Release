@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.6",
+      "versionCode": 336,
+      "publishedAt": "2026-12-19T06:02:25Z",
+      "notes": "v1.4.6 更新说明：\n- [修复] 修复 DetourDeltaTime 在 Time.timeScale 生效后仍重复乘倍速（5x×5x=25x、单帧 0.83s）导致的驾驶席 UI 卡动画半路与事件对话框飞出屏幕问题；仅当 timeScale 未生效时回退手动缩放并封顶 0.10s\n- [修复] LimbusSIG 新增 IL2CPP GC MarkObject 坏指针（0x10000000000）特征匹配安全返回守卫，避免 AssetGarbageCol 与 UnityMain 切场景回收资源时闪退（不硬编码偏移，版本更新通用）\n- [保留] 完整保留 ChoiceEventController 倍速保护、全模式战报安全清洗、镜牢 MirrorDungeonInputAnalytics 洗白与遥测域名拦截\n- build 336（支持从 334 / 335 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.6-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.6/LimbusPluginAndroid-v1.4.6-arm64.apk",
+      "sizeBytes": 134628719,
+      "sha256": "3bec29e5f152a85bcb684b67774e65f591aa96cc50e00118d26e4989f9914b0e",
+      "patches": [
+        {
+          "fromVersionCode": 335,
+          "fromSha256": "d97df334e26ef9775a49d320ae838fd5002fb28c62f443f256649e1a5fa39c92",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.6/patch-335-to-336.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.6/patch-335-to-336.bsdiff",
+          "patchSize": 2150604,
+          "patchSha256": "d3cdc44b174679869a22170ecdfb5fd99d0b30e80de3d2a6ff0de91c8710a937"
+        },
+        {
+          "fromVersionCode": 334,
+          "fromSha256": "0728dbd571715c135b7486fe0dc25ddc67550c03091b4ccaf7288953199b5a6d",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.6/patch-334-to-336.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.6/patch-334-to-336.bsdiff",
+          "patchSize": 4378290,
+          "patchSha256": "1ce6d54fb2bead763497eb231bdf93e7703f9a9bf34e6ca818666cf90025e0e0"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.5",
       "versionCode": 335,
       "publishedAt": "2026-12-19T05:36:29Z",
