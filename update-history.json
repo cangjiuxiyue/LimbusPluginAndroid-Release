@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.10",
+      "versionCode": 340,
+      "publishedAt": "2026-12-20T12:21:52Z",
+      "notes": "v1.4.10 更新说明：\n- [新增] 将「登场即死 (enemyInstantDeath)」升级为「直接过关」：进场后直调 StageController::EndStageForcely_NormalEnd() 并配合 get_IsWin() Hook 返回 true，无需清怪直接进入胜利结算\n- [修复] 根治大厅/驾驶席 UI 卡动画半路：移除错误的全局单例 g_tsInstance != NULL 战斗判定，将全部 9 处倍速入口统一收口至 ShouldApplyTimeScale(now)，并禁止对 unscaledDeltaTime 倍速缩放，离开战斗或过关后立即回落 1.0x\n- [保留] 完整保留授权自动开启悬浮球、未授权默认全关保护、巡航「战斗自动」安全模式、ChoiceEventController 倍速保护与 IL2CPP GC 坏指针恢复守卫\n- build 340（支持从 338 / 339 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.10-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.10/LimbusPluginAndroid-v1.4.10-arm64.apk",
+      "sizeBytes": 134628719,
+      "sha256": "3eb8ddcc22c5bc51c0c88cdbfd774fae7299cd2735b651f2df78644ae1a45544",
+      "patches": [
+        {
+          "fromVersionCode": 339,
+          "fromSha256": "d6b04a3b3be40a2c75bdf92c4080a168dc7e38fad51c171535f2ee9e604ed151",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.10/patch-339-to-340.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.10/patch-339-to-340.bsdiff",
+          "patchSize": 4261430,
+          "patchSha256": "03644812b3136966ffc1f45f764fc664611d9a76c9b1e497074dfaa42d8f7225"
+        },
+        {
+          "fromVersionCode": 338,
+          "fromSha256": "b03db90e0ef556d44b20f55c3784ec66102598d6777e0eb6c96489656970baab",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.10/patch-338-to-340.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.10/patch-338-to-340.bsdiff",
+          "patchSize": 4327849,
+          "patchSha256": "3b9e9bc65c0066cae54263e888561a19cabaf20c438729a17134aa86273c48a8"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.9",
       "versionCode": 339,
       "publishedAt": "2026-12-20T04:34:20Z",
