@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.9",
+      "versionCode": 339,
+      "publishedAt": "2026-12-20T04:34:20Z",
+      "notes": "v1.4.9 更新说明：\n- [修复] 将倍速（Time.timeScale）严格限制在激活的战斗流程内生效，非战斗界面（驾驶席/大厅/选关/镜牢大地图/事件/剧情）主动回落 1.0x，彻底避免 UI 卡动画半路与重影\n- [体验] 持有有效卡密且已授予悬浮窗权限时，启动应用或激活卡密后默认自动打开悬浮球\n- [保留] 完整保留卡密入口调整、未授权默认全关保护、巡航「战斗自动」安全模式、双重加速修复与 IL2CPP GC 坏指针恢复守卫\n- build 339（支持从 337 / 338 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.9-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.9/LimbusPluginAndroid-v1.4.9-arm64.apk",
+      "sizeBytes": 134628719,
+      "sha256": "d6b04a3b3be40a2c75bdf92c4080a168dc7e38fad51c171535f2ee9e604ed151",
+      "patches": [
+        {
+          "fromVersionCode": 338,
+          "fromSha256": "b03db90e0ef556d44b20f55c3784ec66102598d6777e0eb6c96489656970baab",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.9/patch-338-to-339.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.9/patch-338-to-339.bsdiff",
+          "patchSize": 4226630,
+          "patchSha256": "a190b9a0632a4edf0b02717ef153d4fcb53daa6435d7847277c23eee775a9d48"
+        },
+        {
+          "fromVersionCode": 337,
+          "fromSha256": "218fafb269c13e84859ab3e1ede72a9e6ec3cf75d32093595639db3942bfe1de",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.9/patch-337-to-339.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.9/patch-337-to-339.bsdiff",
+          "patchSize": 4358815,
+          "patchSha256": "14585f24dca870cd290b1b96698bd2aa3611a31d6554ba18557b3896982eaa11"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.8",
       "versionCode": 338,
       "publishedAt": "2026-12-20T03:22:54Z",
