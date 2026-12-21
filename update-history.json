@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.11",
+      "versionCode": 341,
+      "publishedAt": "2026-12-21T01:09:20Z",
+      "notes": "v1.4.11 更新说明：\n- [增强] 按战斗模式细分回合数安全伪装，并修复原 == 1 漏过 0 回合的边界问题：\n  - 铁道线（ReqPacket_ExitRailwayDungeonNode）：< 100 时伪装为 100~128 回合\n  - 映射战斗 / 镜牢（ReqPacket_ExitMirrorDungeonMapNode）：< 20 时伪装为 20~30 回合\n  - 其他战斗（StageResultData / ReqPacket_ExitStageBattle）：< 10 时伪装为 10~17 回合（且不低于 waveCount + 8）\n- [保留] 完整保留直接过关、全 9 处倍速战斗内收口、授权自动开启悬浮球与 IL2CPP GC 坏指针恢复守卫\n- build 341（支持从 339 / 340 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.11-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.11/LimbusPluginAndroid-v1.4.11-arm64.apk",
+      "sizeBytes": 134628719,
+      "sha256": "86bf6f43a02c49893b5fc4aec054edf140e78b8528a862bb0aec958a10f55771",
+      "patches": [
+        {
+          "fromVersionCode": 340,
+          "fromSha256": "3eb8ddcc22c5bc51c0c88cdbfd774fae7299cd2735b651f2df78644ae1a45544",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.11/patch-340-to-341.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.11/patch-340-to-341.bsdiff",
+          "patchSize": 2905973,
+          "patchSha256": "83e1df8b5ad7ebce4ee095f9dbbf95350235c5d92f20e350b9d3d4ce49be4f40"
+        },
+        {
+          "fromVersionCode": 339,
+          "fromSha256": "d6b04a3b3be40a2c75bdf92c4080a168dc7e38fad51c171535f2ee9e604ed151",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.11/patch-339-to-341.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.11/patch-339-to-341.bsdiff",
+          "patchSize": 4279970,
+          "patchSha256": "0608bf6548b753f14990d0ead612aa13708e13988af479d2a0d7c0f7fb26ab94"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.10",
       "versionCode": 340,
       "publishedAt": "2026-12-20T12:21:52Z",
