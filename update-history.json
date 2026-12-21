@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.12",
+      "versionCode": 342,
+      "publishedAt": "2026-12-21T06:03:37Z",
+      "notes": "v1.4.12 更新说明：\n- [修复] Hook StageController::EndStage / Clear 并在直接过关后立即清空 g_inBattleTs 与阶段指针，配合类型校验杜绝跨场悬空指针\n- [修复] 直接过关零伤害统计兜底：atkDict / takeDict / stat 列表中 0 值自动填充合理区间（输出 100~300，承伤 45~172）\n- [修复] 采光本（ReqPacket_ExitExpDungeon / ReqPacket_ExitThreadDungeon）动态反射绑定回合与统计字段并执行清洗\n- [优化] 铁道线节点回合缓存防重复放大；直接过关延迟调整至 2500ms 给开场剧情/教学/必败演出留足挂载窗口；主线程延时上限收紧至 3500ms 防 ANR\n- build 342（支持从 340 / 341 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.12-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.12/LimbusPluginAndroid-v1.4.12-arm64.apk",
+      "sizeBytes": 134632815,
+      "sha256": "0664e42ac7af83ad446cd320aa40e7ec601657dca30a15a3973430b143247b54",
+      "patches": [
+        {
+          "fromVersionCode": 341,
+          "fromSha256": "86bf6f43a02c49893b5fc4aec054edf140e78b8528a862bb0aec958a10f55771",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.12/patch-341-to-342.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.12/patch-341-to-342.bsdiff",
+          "patchSize": 4278990,
+          "patchSha256": "2392fd6def136fe0bf784cd30d51245c61991e744578789b24e818840b17bc4f"
+        },
+        {
+          "fromVersionCode": 340,
+          "fromSha256": "3eb8ddcc22c5bc51c0c88cdbfd774fae7299cd2735b651f2df78644ae1a45544",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.12/patch-340-to-342.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.12/patch-340-to-342.bsdiff",
+          "patchSize": 2986602,
+          "patchSha256": "0255ade3bc3d7225ad8e9ae69d210bded21c1302139ca3689310aec352a9f891"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.11",
       "versionCode": 341,
       "publishedAt": "2026-12-21T01:09:20Z",
