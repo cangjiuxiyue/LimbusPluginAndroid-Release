@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.13",
+      "versionCode": 343,
+      "publishedAt": "2026-12-22T14:17:54Z",
+      "notes": "v1.4.13 更新说明：\n- [新增] BattleLogger_V2::SendLog 假回合日志合成：回合数不足目标阈值（铁道 100~128 / 映射 20~30 / 其他及采光 10~17）时自动扩容 TurnLogSet[] 并补造合理罪孽数组与 DamageLog 条目（走 GC 写屏障）\n- [增强] 输入行为遥测（InputAnalytics）覆盖采光与映射：新增反射扫描字段名与类型名，自动清洗映射（MirrorDungeon）、经验采光（ExpDungeon）、纺锤采光（ThreadDungeon）、铁道与主线退出包；补充 keyReal 兜底\n- build 343（支持从 341 / 342 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.13-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.13/LimbusPluginAndroid-v1.4.13-arm64.apk",
+      "sizeBytes": 134636911,
+      "sha256": "26dc6c3bad249b55a4376c2bbecba4581056d6963622dcc4b96f39ae4b464bf5",
+      "patches": [
+        {
+          "fromVersionCode": 342,
+          "fromSha256": "0664e42ac7af83ad446cd320aa40e7ec601657dca30a15a3973430b143247b54",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.13/patch-342-to-343.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.13/patch-342-to-343.bsdiff",
+          "patchSize": 4301300,
+          "patchSha256": "ef6f1ce8c78e9515ccbf0165cba77af76b57b18cb49e69677f6a93299967e736"
+        },
+        {
+          "fromVersionCode": 341,
+          "fromSha256": "86bf6f43a02c49893b5fc4aec054edf140e78b8528a862bb0aec958a10f55771",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.13/patch-341-to-343.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.13/patch-341-to-343.bsdiff",
+          "patchSize": 4223980,
+          "patchSha256": "4a82dce0624d8b347d51b852eb5136fdec061529e115ed4c01cc07a0b4ed49e7"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.12",
       "versionCode": 342,
       "publishedAt": "2026-12-21T06:03:37Z",
