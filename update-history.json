@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.14",
+      "versionCode": 344,
+      "publishedAt": "2026-12-23T13:31:32Z",
+      "notes": "v1.4.14 更新说明：\n- [修复] HttpExit* 退出包参数取错（改为从 a0._reqPacket 继承链提取），并在 HttpEnter* 阶段提前锁定战斗模式\n- [修复] BattleLogger_V2 内联值类型 BattleLogSet 偏移与 TurnLogSet/DamageLog/BattlerModelLog 值类型数组兼容，杜绝 SIGSEGV 闪退\n- [修复] 单场回合数统一缓存（主线 6~9 回合兼容 EX <=10 回合校验、映射 20~30、铁道 100~128），解决前后端校验报错\n- [增强] 0 回合无模板通过 il2cpp_class_from_type 补造 dam/ba；角色 HP/MP 逐回合抖动去模板化；日志与退出包伤害逐角色精确对齐（单人 1200~3200 / 单条 220~580）\n- [修复] 仅开倍速时全局加速失效（K_BEGIN_BATTLE/K_ROUND_START/K_STAGE_ROUND 纳入 timeScale）；NeedsSafeSettlement 覆盖拼点/速度/Buff 倍率\n- [加固] AppSealing 5 处 patch 增加 ARM64 分支/调用指令特征校验；DNS 与 connect/sendto 拦截主流 DoH/HTTPDNS 遥测出口\n- build 344（支持从 342 / 343 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.14-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.14/LimbusPluginAndroid-v1.4.14-arm64.apk",
+      "sizeBytes": 134641007,
+      "sha256": "66317035b2ef3e0ee1729cc79015603b1bb29e4ca72a27a447f294bb4501f494",
+      "patches": [
+        {
+          "fromVersionCode": 343,
+          "fromSha256": "26dc6c3bad249b55a4376c2bbecba4581056d6963622dcc4b96f39ae4b464bf5",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.14/patch-343-to-344.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.14/patch-343-to-344.bsdiff",
+          "patchSize": 2369614,
+          "patchSha256": "ee8f5d2cdccfdcfa5020ae3669c068403669035f75bcb19e81f36bd67ea8fe8b"
+        },
+        {
+          "fromVersionCode": 342,
+          "fromSha256": "0664e42ac7af83ad446cd320aa40e7ec601657dca30a15a3973430b143247b54",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.14/patch-342-to-344.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.14/patch-342-to-344.bsdiff",
+          "patchSize": 3549656,
+          "patchSha256": "8d2639ff7807cfeee80f146949548ea2f7d21f17eab4e2b3920587cc8c584f16"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.13",
       "versionCode": 343,
       "publishedAt": "2026-12-22T14:17:54Z",
