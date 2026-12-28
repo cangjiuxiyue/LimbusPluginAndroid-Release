@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.15",
+      "versionCode": 345,
+      "publishedAt": "2026-12-28T13:10:42Z",
+      "notes": "v1.4.15 更新说明：\n- [同步] 完整整合上游巡航与 Mod 核心更新（后台巡航恢复、镜牢商店退款/折扣对账、队伍库本地备份与跨重装核对、独立领航跨战重读手牌、战斗回执接续、跨平台语音包音频 ID 适配、息屏巡航等）\n- [新增] 巡航战斗卡死看门狗：战斗连续 120 秒无进展或触发战斗超时暂停时自动重启游戏并接续任务（90 秒冷启动宽限、150 秒冷却、连续 3 次熔断保护，有进展自动清零）\n- [保留] 全部本地特性完整保留（辅助功能与卡密门控、深金暗色主题、战斗加速/日志同步、AppSealing ARM64 指令校验与 DoH/HTTPDNS/DNS 遥测拦截）\n- build 345（支持从 343 / 344 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.15-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.15/LimbusPluginAndroid-v1.4.15-arm64.apk",
+      "sizeBytes": 135205717,
+      "sha256": "bb2119d01789a460ded0afc63b04b3dd9b61f62d1044be81053d195ca54ad4c9",
+      "patches": [
+        {
+          "fromVersionCode": 344,
+          "fromSha256": "66317035b2ef3e0ee1729cc79015603b1bb29e4ca72a27a447f294bb4501f494",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.15/patch-344-to-345.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.15/patch-344-to-345.bsdiff",
+          "patchSize": 4993283,
+          "patchSha256": "04271e59b546258aa96aab4fb1e3a8acd8db836cb74c60cec8bb687e5302bafa"
+        },
+        {
+          "fromVersionCode": 343,
+          "fromSha256": "26dc6c3bad249b55a4376c2bbecba4581056d6963622dcc4b96f39ae4b464bf5",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.15/patch-343-to-345.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.15/patch-343-to-345.bsdiff",
+          "patchSize": 4994169,
+          "patchSha256": "16659b510d9c90ccae5cf2f80520a9bb55b567bfbd1da8beb39c2031e1fa1c05"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.14",
       "versionCode": 344,
       "publishedAt": "2026-12-23T13:31:32Z",
