@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "tag": "v1.4.16",
+      "versionCode": 346,
+      "publishedAt": "2026-12-29T01:46:33Z",
+      "notes": "v1.4.16 更新说明：\n- [调整] 巡航战斗卡死自动重启超时由 2 分钟延长至 6 分钟（360 秒），避免长回合动画或高难长战误触发重启\n- build 346（支持从 344 / 345 增量补丁升级，更早版本可自动多跳接力）",
+      "assetName": "LimbusPluginAndroid-v1.4.16-arm64.apk",
+      "assetUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.16/LimbusPluginAndroid-v1.4.16-arm64.apk",
+      "sizeBytes": 135205717,
+      "sha256": "c42220043e7aa58525359327f49f7179a2d5a09510e6be5652e1002c60ed94d6",
+      "patches": [
+        {
+          "fromVersionCode": 345,
+          "fromSha256": "bb2119d01789a460ded0afc63b04b3dd9b61f62d1044be81053d195ca54ad4c9",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.16/patch-345-to-346.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.16/patch-345-to-346.bsdiff",
+          "patchSize": 3889236,
+          "patchSha256": "37d776750b665ab3623aba8d926b78d81609e056b998bf3d58bd50b72720e015"
+        },
+        {
+          "fromVersionCode": 344,
+          "fromSha256": "66317035b2ef3e0ee1729cc79015603b1bb29e4ca72a27a447f294bb4501f494",
+          "patchUrl": "https://github.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.16/patch-344-to-346.bsdiff",
+          "giteePatchUrl": "https://gitee.com/cangjiuxiyue/LimbusPluginAndroid-Release/releases/download/v1.4.16/patch-344-to-346.bsdiff",
+          "patchSize": 4993138,
+          "patchSha256": "7b66c3be1a2b8e4535e9e031c3f8601f5d3e0877d9ff3aeaac35b1524b8a2a8e"
+        }
+      ]
+    },
+    {
       "tag": "v1.4.15",
       "versionCode": 345,
       "publishedAt": "2026-12-28T13:10:42Z",
